@@ -6,6 +6,8 @@ ShelfSort is a Windows app that organizes your Steam library into real Steam col
 
 ### [Download ShelfSort for Windows](https://github.com/AlonelyCat31/ShelfSort/releases/latest)
 
+Enjoying it? [Buy me a coffee](https://buymeacoffee.com/alonelycat31) or [donate with PayPal](https://www.paypal.com/paypalme/gamehubbot).
+
 ![ShelfSort dashboard](assets/dashboard.png)
 
 ## Why ShelfSort
@@ -57,6 +59,15 @@ ShelfSort finds the games on your PC automatically. To include every game you ow
 ## Support
 
 Found a bug or have an idea? [Open an issue](https://github.com/AlonelyCat31/ShelfSort/issues).
+
+## Support the project
+
+If ShelfSort saved you some time, you can support its development:
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/alonelycat31)
+[![PayPal](https://img.shields.io/badge/PayPal-003087?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/paypalme/gamehubbot)
+
+Thank you!
 
 ## Credits and legal
 
