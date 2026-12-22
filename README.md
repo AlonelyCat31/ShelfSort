@@ -35,7 +35,7 @@ Big Steam libraries get messy fast. Hundreds of games, no order, and sorting the
 
 ## Install
 
-1. Download `ShelfSort Setup 1.0.0.exe` from the [latest release](https://github.com/AlonelyCat31/ShelfSort/releases/latest).
+1. Download `ShelfSort-Setup-1.0.0.exe` from the [latest release](https://github.com/AlonelyCat31/ShelfSort/releases/latest).
 2. Run it and follow the installer.
 3. Windows may show "Windows protected your PC" because the installer is not code-signed yet. Click **More info**, then **Run anyway**.
 
