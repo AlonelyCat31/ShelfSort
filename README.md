@@ -39,7 +39,7 @@ Big Steam libraries get messy fast. Hundreds of games, no order, and sorting the
 
 1. Download `ShelfSort-Setup-1.0.0.exe` from the [latest release](https://github.com/AlonelyCat31/ShelfSort/releases/latest).
 2. Run it and follow the installer.
-3. Windows may show "Windows protected your PC" because the installer is not code-signed yet. Click **More info**, then **Run anyway**.
+3. Windows will likely show "Windows protected your PC". This is Windows SmartScreen, and it appears because the installer is not code-signed (a paid certificate), not because anything is wrong with it. Click **More info**, then **Run anyway**.
 
 **Requirements:** Windows 10 or 11 (64-bit) with Steam installed and signed in at least once.
 
@@ -51,6 +51,10 @@ Steam keeps collections in memory while it runs, so ShelfSort closes Steam brief
 2. ShelfSort closes Steam normally. Your games and downloads are not affected.
 3. ShelfSort backs up your collections, writes the new ones and checks them.
 4. Steam starts again and your new collections are there, synced to Steam Cloud.
+
+### Steam updates
+
+Steam saves collections in a format that Valve does not publicly document. If a Steam update changes it, syncing could stop working until ShelfSort is updated. Nothing would be lost, since ShelfSort backs up your collections before every change, and I'll keep ShelfSort updated to follow Steam's changes.
 
 ## Optional: Steam Web API key
 
