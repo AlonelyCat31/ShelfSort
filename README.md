@@ -23,6 +23,20 @@ Big Steam libraries get messy fast. Hundreds of games, no order, and sorting the
 - **Backlog tracking.** See what you have never played, what you are playing now and what is worth going back to.
 - **Library view.** Fast search, filters, notes and per-game status, with drag and drop onto collections.
 - **Statistics** and **"what to play next"** suggestions, all computed on your PC.
+- **Templates.** Start from a ready-made setup (by genre, by series, Steam Deck, social and more) and share your own setup as a file.
+- **Extra collections.** Optional Steam Deck Verified / Playable, Short games, Multiplayer, Co-op, Couch co-op and Controller support collections.
+- **Undo last sync** in one click.
+
+### More than sorting
+
+- **Play Next.** Can't decide? A picker chooses from your backlog, with filters for installed, short, co-op, Deck Verified and how long a game takes to beat.
+- **Playtime goals** like "finish 2 games this month", tracked from your Steam playtime.
+- **Achievements.** Your completion across every game, what's almost done and the easiest achievements left.
+- **Year in review and library card.** Shareable images of your year in games and your library.
+- **Wishlist and sales.** Your wishlist with live prices, discounts and release dates.
+- **Play with Friends.** Multiplayer games you and your Steam friends both own.
+- **Storage.** Big installed games you haven't played in months, so you can free up space.
+- **Quick launcher.** Press Ctrl+Alt+S anywhere, type a game and press Enter to play.
 
 ![Choosing the sort order](assets/sort-priority.png)
 
@@ -37,7 +51,7 @@ Big Steam libraries get messy fast. Hundreds of games, no order, and sorting the
 
 ## Install
 
-1. Download `ShelfSort-Setup-1.0.1.exe` from the [latest release](https://github.com/AlonelyCat31/ShelfSort/releases/latest).
+1. Download `ShelfSort-Setup-1.1.0.exe` from the [latest release](https://github.com/AlonelyCat31/ShelfSort/releases/latest).
 2. Run it and follow the installer.
 3. Windows will likely show "Windows protected your PC". This is Windows SmartScreen, and it appears because the installer is not code-signed (a paid certificate), not because anything is wrong with it. Click **More info**, then **Run anyway**.
 
