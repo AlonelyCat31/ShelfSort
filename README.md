@@ -37,6 +37,8 @@ Big Steam libraries get messy fast. Hundreds of games, no order, and sorting the
 - **Play with Friends.** Multiplayer games you and your Steam friends both own.
 - **Storage.** Big installed games you haven't played in months, so you can free up space.
 - **Quick launcher.** Press Ctrl+Alt+S anywhere, type a game and press Enter to play.
+- **Theme Shop.** 17 free themes. Shape themes turn your library into a bookshelf, game cases, cartridges, polaroids, vinyl or holo cards. Colour themes change the look.
+- **Soundtracks.** Search any Steam game and play its soundtrack from Spotify or YouTube inside the app. With Spotify Premium, play the full album in your Spotify app.
 
 ![Choosing the sort order](assets/sort-priority.png)
 
@@ -51,7 +53,7 @@ Big Steam libraries get messy fast. Hundreds of games, no order, and sorting the
 
 ## Install
 
-1. Download `ShelfSort-Setup-1.1.0.exe` from the [latest release](https://github.com/AlonelyCat31/ShelfSort/releases/latest).
+1. Download `ShelfSort-Setup-1.2.0.exe` from the [latest release](https://github.com/AlonelyCat31/ShelfSort/releases/latest).
 2. Run it and follow the installer.
 3. Windows will likely show "Windows protected your PC". This is Windows SmartScreen, and it appears because the installer is not code-signed (a paid certificate), not because anything is wrong with it. Click **More info**, then **Run anyway**.
 
